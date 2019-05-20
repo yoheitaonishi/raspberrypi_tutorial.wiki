@@ -1,3 +1,5 @@
+## AWS IoT Core
+
 基本的には、IoTデバイスとやりとりをするもの  
 IoTデバイスが取得したセンサーデータをAWS IoTに投げ、モデルを作成して再度デバイスへ投げ返し改良していくスタイル。
 
@@ -15,3 +17,20 @@ https://aws.amazon.com/jp/iot-core/
 API Keyがあれば情報は引き出せるし問題なく完結できる
 ただ、イマイチIoT Coreが何をやるかわからない
 
+https://ap-northeast-1.console.aws.amazon.com/iot/home?region=ap-northeast-1#/tutorial?step=1
+
+ルールエンジンでセンサーから受け取った内容に応じてどうゆうアクションをとるかのルールを決定する
+
+> ルールエンジンによって、AWS Lambda 関数や DynamoDB テーブルといったクラウドエンドポイントにメッセージをルーティングできます。
+> https://docs.aws.amazon.com/ja_jp/iot/latest/developerguide/iot-rule-actions.html
+
+## AWS IoT Analytics
+
+https://aws.amazon.com/jp/iot-analytics/#
+
+> IoT 分析プラットフォームの構築に通常伴うコストや複雑さについて心配する必要はありません。このサービスは、IoT アプリケーションや機械学習のユースケースで最適かつ正確な判断を下すために、IoT データを分析してインサイトを得る最も簡単な手段です。
+
+ドキュメントはこちら  
+https://docs.aws.amazon.com/iotanalytics/index.html  
+ざっくりいうとセンサーデータの分析ができる。前処理もやってくれて、事前学習用のモデルも準備している  
+また、関係性の高い外部情報も持ってこれる（天気とか気温とか）
